@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# media not used by the site (full trailer and old working files)
+/public/media/trailer.mp4
+/public/media/card-storm.*
+/public/media/card-thor.*
+/public/media/card-mask.*
+/public/media/card-sorcery.*
+/public/media/card-blast.*
+/public/media/helmet.webp
+/public/media/doom.webp
+/public/media/doom-depth.webp

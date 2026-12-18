@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Avengers: Doomsday — Fan Concept Site
 
-## Getting Started
+A cinematic, scroll-driven fan concept site for *Avengers: Doomsday* (now in theaters, 12.18.26).
+Designed & built by [@buildwith.gautam](https://www.instagram.com/buildwith.gautam/).
 
-First, run the development server:
+> Fan concept. Not affiliated with Marvel Studios or Disney. All film footage and characters belong to their owners.
+
+## What's inside
+
+- **Loader:** Marvel-style intro clip with a premium curtain reveal into the hero.
+- **I · The Mask (hero):** a WebGL Doom/Stark split face. A lightning bolt strikes down the rift, the hall flashes, and the faces burn open. It keeps crackling, re-strikes on idle, and lights whichever side your cursor is on. DOOM | face | SDAY title, a WebGL torch-lit hall, embers and a cursor torch.
+- **II · Incursion:** a pinned, gap-free reel of four 2560px slow-motion shots that wipe into each other.
+- **III · The Last Stand:** a horizontal pinned gallery with a velocity skew and a focus that lights the centred panel.
+- **IV · Kneel:** an SVG-masked KNEEL title over footage.
+- **V · Doomsday:** the title film plays on arrival, then holds on a blurred frame. It replays on re-entry. The trailer popup uses Marvel's official YouTube upload.
+- **Motion:** GSAP (ScrollTrigger, SplitText), Lenis smooth scroll, three.js shaders, a custom reticle cursor and film grain. Scrolling up restores every section exactly.
+
+## Stack
+
+Next.js 16 (App Router) · React 19 · GSAP 3 · Lenis · three.js · TypeScript
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000. Built and tuned for a 1536×864 laptop viewport.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/components`: Loader, Nav, Hero (+ SplitFace, Hall), Incursion, Stand, Kneel, Finale, Trailer, Cursor
+- `src/lib/motion.ts`: GSAP and Lenis setup
+- `public/media`: the clips and images the site uses
